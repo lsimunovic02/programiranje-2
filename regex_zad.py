@@ -1,0 +1,13 @@
+import re
+unos=input("Unesite string:")
+reg='^r+.*r+$'
+uvjet1=re.match(reg,unos)
+
+reg2 = '[0-5]'
+uvjet2 = re.search(reg2, unos)
+
+reg3 = '\s'
+uvjet3 = re.search(reg3, unos)
+
+if uvjet1 and uvjet2 and uvjet3:
+    print("ispravno")
